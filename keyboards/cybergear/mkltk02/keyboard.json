@@ -3,8 +3,8 @@
     "manufacturer": "CyberGear",
     "maintainer": "qmk",
     "usb": {
-        "vid": "0xFEED",
-        "pid": "0x0000",
+        "vid": "0x6367",
+        "pid": "0x6C01",
         "device_version": "0.0.1"
     },
     "processor": "at90usb1286",
@@ -16,6 +16,15 @@
     "diode_direction": "COL2ROW",
     "bootmagic": {
         "matrix": [0, 4]
+    },
+    "features": {
+        "bootmagic": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "qmk": {
+        "tap_keycode_delay": 10
     },
     "layouts": {
         "LAYOUT": {
