@@ -20,7 +20,7 @@ static bool isFloodGateOpen = false;
 static int delay = 0;
 
 enum custom_keycodes {
-    FLOOD = SAFE_RANGE
+    FLOOD = QK_KB_0  // Use VIA-safe custom keycode range
 };
 
 
