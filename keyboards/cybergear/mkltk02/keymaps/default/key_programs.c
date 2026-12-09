@@ -47,6 +47,18 @@ static uint8_t read_byte(uint16_t offset) {
     return b;
 }
 
+// VIA's macro editor rejects mouse keycodes
+static uint8_t program_keycode(uint8_t keycode) {
+    switch (keycode) {
+        case KC_PAUSE:
+            return MS_BTN1;
+        case KC_SCROLL_LOCK:
+            return MS_BTN2;
+        default:
+            return keycode;
+    }
+}
+
 static step_action_t read_action(uint16_t pos) {
     step_action_t a = {.type = ACT_END, .value = 0, .next = pos};
     uint8_t  c = read_byte(pos++);
@@ -79,7 +91,7 @@ static step_action_t read_action(uint16_t pos) {
         }
         a.type = ACT_DELAY;
     } else {
-        a.value = read_byte(pos++);
+        a.value = program_keycode(read_byte(pos++));
         if (a.value == KC_NO) {
             a.type = ACT_SKIP;
         } else if (code == SS_TAP_CODE) {
