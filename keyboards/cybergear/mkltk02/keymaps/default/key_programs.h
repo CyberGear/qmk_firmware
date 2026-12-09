@@ -3,7 +3,7 @@
 #include "quantum.h"
 
 #ifndef PROGRAM_SLOTS
-#    define PROGRAM_SLOTS 8
+#    define PROGRAM_SLOTS 15
 #endif
 
 #ifndef PROGRAM_MAX_TRACKS
@@ -41,4 +41,3 @@ bool program_is_running(uint8_t id);
 
 bool process_record_programs(uint16_t keycode, keyrecord_t *record);
 void programs_task(void);
-void programs_caps_lock(bool on);

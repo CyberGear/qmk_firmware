@@ -28,6 +28,13 @@
     {"name": "Toggle program M5", "title": "Start/stop macro M5 as a looping program", "shortName": "PT5"},
     {"name": "Toggle program M6", "title": "Start/stop macro M6 as a looping program", "shortName": "PT6"},
     {"name": "Toggle program M7", "title": "Start/stop macro M7 as a looping program", "shortName": "PT7"},
+    {"name": "Toggle program M8", "title": "Start/stop macro M8 as a looping program", "shortName": "PT8"},
+    {"name": "Toggle program M9", "title": "Start/stop macro M9 as a looping program", "shortName": "PT9"},
+    {"name": "Toggle program M10", "title": "Start/stop macro M10 as a looping program", "shortName": "PT10"},
+    {"name": "Toggle program M11", "title": "Start/stop macro M11 as a looping program", "shortName": "PT11"},
+    {"name": "Toggle program M12", "title": "Start/stop macro M12 as a looping program", "shortName": "PT12"},
+    {"name": "Toggle program M13", "title": "Start/stop macro M13 as a looping program", "shortName": "PT13"},
+    {"name": "Toggle program M14", "title": "Start/stop macro M14 as a looping program", "shortName": "PT14"},
     {"name": "Hold program M0", "title": "Run macro M0 as a program while held", "shortName": "PH0"},
     {"name": "Hold program M1", "title": "Run macro M1 as a program while held", "shortName": "PH1"},
     {"name": "Hold program M2", "title": "Run macro M2 as a program while held", "shortName": "PH2"},
@@ -35,6 +42,13 @@
     {"name": "Hold program M4", "title": "Run macro M4 as a program while held", "shortName": "PH4"},
     {"name": "Hold program M5", "title": "Run macro M5 as a program while held", "shortName": "PH5"},
     {"name": "Hold program M6", "title": "Run macro M6 as a program while held", "shortName": "PH6"},
-    {"name": "Hold program M7", "title": "Run macro M7 as a program while held", "shortName": "PH7"}
+    {"name": "Hold program M7", "title": "Run macro M7 as a program while held", "shortName": "PH7"},
+    {"name": "Hold program M8", "title": "Run macro M8 as a program while held", "shortName": "PH8"},
+    {"name": "Hold program M9", "title": "Run macro M9 as a program while held", "shortName": "PH9"},
+    {"name": "Hold program M10", "title": "Run macro M10 as a program while held", "shortName": "PH10"},
+    {"name": "Hold program M11", "title": "Run macro M11 as a program while held", "shortName": "PH11"},
+    {"name": "Hold program M12", "title": "Run macro M12 as a program while held", "shortName": "PH12"},
+    {"name": "Hold program M13", "title": "Run macro M13 as a program while held", "shortName": "PH13"},
+    {"name": "Hold program M14", "title": "Run macro M14 as a program while held", "shortName": "PH14"}
   ]
 }

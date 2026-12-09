@@ -357,19 +357,6 @@ void programs_task(void) {
     }
 }
 
-void programs_caps_lock(bool on) {
-    static bool caps_on = false;
-    if (on == caps_on) {
-        return;
-    }
-    caps_on = on;
-    if (on) {
-        program_start(0);
-    } else {
-        program_stop(0);
-    }
-}
-
 bool process_record_programs(uint16_t keycode, keyrecord_t *record) {
     bool pressed = record->event.pressed;
     if (keycode == PSTOP) {
