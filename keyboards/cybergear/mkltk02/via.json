@@ -19,10 +19,22 @@
     ]
   },
   "customKeycodes": [
-    {
-      "name": "FLOOD",
-      "title": "Flood Newlines",
-      "shortName": "FLOOD"
-    }
+    {"name": "Stop all programs", "title": "Stop all running key programs and release their keys", "shortName": "PSTOP"},
+    {"name": "Toggle program M0", "title": "Start/stop macro M0 as a looping program", "shortName": "PT0"},
+    {"name": "Toggle program M1", "title": "Start/stop macro M1 as a looping program", "shortName": "PT1"},
+    {"name": "Toggle program M2", "title": "Start/stop macro M2 as a looping program", "shortName": "PT2"},
+    {"name": "Toggle program M3", "title": "Start/stop macro M3 as a looping program", "shortName": "PT3"},
+    {"name": "Toggle program M4", "title": "Start/stop macro M4 as a looping program", "shortName": "PT4"},
+    {"name": "Toggle program M5", "title": "Start/stop macro M5 as a looping program", "shortName": "PT5"},
+    {"name": "Toggle program M6", "title": "Start/stop macro M6 as a looping program", "shortName": "PT6"},
+    {"name": "Toggle program M7", "title": "Start/stop macro M7 as a looping program", "shortName": "PT7"},
+    {"name": "Hold program M0", "title": "Run macro M0 as a program while held", "shortName": "PH0"},
+    {"name": "Hold program M1", "title": "Run macro M1 as a program while held", "shortName": "PH1"},
+    {"name": "Hold program M2", "title": "Run macro M2 as a program while held", "shortName": "PH2"},
+    {"name": "Hold program M3", "title": "Run macro M3 as a program while held", "shortName": "PH3"},
+    {"name": "Hold program M4", "title": "Run macro M4 as a program while held", "shortName": "PH4"},
+    {"name": "Hold program M5", "title": "Run macro M5 as a program while held", "shortName": "PH5"},
+    {"name": "Hold program M6", "title": "Run macro M6 as a program while held", "shortName": "PH6"},
+    {"name": "Hold program M7", "title": "Run macro M7 as a program while held", "shortName": "PH7"}
   ]
 }
